@@ -1,14 +1,14 @@
 {
-  "versionCode": 33,
-  "versionName": "0.20.0",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.0/carnext-launcher-0.20.0-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "4209fc8e650cb8bed972a04c2a3351672a24c78c2997924f174c9b43c297daff",
-  "changelog": "CarNext Launcher 0.20.0: Tái kiến trúc trợ lý AI theo hướng Apple Siri (Siri Orb phản ứng giọng nói, viền sáng 4 cạnh, thẻ kết quả kính trượt trực tiếp, âm báo Earcons, nghe nối tiếp 4 giây, xác nhận bằng giọng nói, định tuyến lai cục bộ <30ms, phím giọng nói vô lăng, Type-to-Siri); bổ sung hệ thống 4 phong cách x 3 hình khối biểu tượng ứng dụng native; thống nhất hoàn toàn thương hiệu CarNext Launcher.",
+  "versionCode": 34,
+  "versionName": "0.20.1",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.1/carnext-launcher-0.20.1-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "b604181d412fe6fab14caebf38dda640b96f70d6011c93a79e68ae5b48e77596",
+  "changelog": "CarNext Launcher 0.20.1: Sửa triệt để lỗi khi điều hướng từ app full màn hình về trang chủ — không còn kẹt ở AppDrawer/Cài đặt khi bấm HOME; giữ sống VirtualDisplay và đổi kích thước tại chỗ giúp ứng dụng trong ô không bị load lại hay đứt dẫn đường/nhạc; đánh thức task vẽ lại đúng lúc và dọn trạng thái chạm khi đổi foreground để chấm dứt hiện tượng đứng hình.",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.0/carnext-launcher-0.20.0-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "8247bfc45390e3561d9639002f687ad7ac152bad9f6a7fd5ebc5db31915c374d",
-      "size": 18497043
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.1/carnext-launcher-0.20.1-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "12317d55386c95a0ea3166e28fee9524819ee446d15215ca5bd5c5b32a6ec590",
+      "size": 18502907
     }
   },
   "package": "com.carnext.launcher",
