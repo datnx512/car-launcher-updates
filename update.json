@@ -1,14 +1,14 @@
 {
-  "versionCode": 32,
-  "versionName": "0.19.0",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.19.0/carnext-launcher-0.19.0-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "5f1036bb4630d38f5624ee26587dbcec91a685d5b1e300716f66d261bc2e6a09",
-  "changelog": "CarNext Launcher 0.19.0 - Giam ~60% dung luong APK OTA (~20 MB arm64): bo thu vien sherpa-onnx thua, loc dung ABI va nen .so. - Va loi P0 Android: chong deadlock/crash micro wake word, them loc on + khu vong cabin, sua AppPaneView retry/lifecycle va cham da diem, sua Hotspot WPA2 va dat launcher mac dinh. - Va loi AI Agent & TTS: chuan hoa tool_calls OpenAI (het HTTP 400), Cloud TTS raw MP3 + cache truoc quota, tu fallback offline khi mat mang, bao mat Keystore AES-256 & chan HTTP cong khai. - Toi uu giao dien & GPU: tat blur muc Tiet kiem, ban phim khong che o nhap, xac nhan truoc khi xoa bo nho. - Nang cap Flutter Riverpod 3.3.2, device_info_plus 12.4.0, package_info_plus 9.0.1 va tai cau truc module. - Kiem chung: 549/549 test Flutter, analyze 0 loi, JVM unit test & parity 71/71 method xanh.",
+  "versionCode": 33,
+  "versionName": "0.20.0",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.0/carnext-launcher-0.20.0-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "4209fc8e650cb8bed972a04c2a3351672a24c78c2997924f174c9b43c297daff",
+  "changelog": "CarNext Launcher 0.20.0: Tái kiến trúc trợ lý AI theo hướng Apple Siri (Siri Orb phản ứng giọng nói, viền sáng 4 cạnh, thẻ kết quả kính trượt trực tiếp, âm báo Earcons, nghe nối tiếp 4 giây, xác nhận bằng giọng nói, định tuyến lai cục bộ <30ms, phím giọng nói vô lăng, Type-to-Siri); bổ sung hệ thống 4 phong cách x 3 hình khối biểu tượng ứng dụng native; thống nhất hoàn toàn thương hiệu CarNext Launcher.",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.19.0/carnext-launcher-0.19.0-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "cf191ffc31f9a41052f6f5163e305b9d715f1ed107bdd010cba74985b0d6ea7a",
-      "size": 18437172
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.0/carnext-launcher-0.20.0-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "8247bfc45390e3561d9639002f687ad7ac152bad9f6a7fd5ebc5db31915c374d",
+      "size": 18497043
     }
   },
   "package": "com.carnext.launcher",
