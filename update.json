@@ -1,14 +1,14 @@
 {
-  "versionCode": 36,
-  "versionName": "0.20.3",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.3/carnext-launcher-0.20.3-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "3473d24f294c088c6712cc43eb72102b2ce1ad71cbc44c3a66dcd5293d8156be",
-  "changelog": "CarNext Launcher 0.20.3: Tối ưu mạnh tốc độ cảm ứng trong ô ứng dụng — gộp sự kiện kéo tránh dồn hàng đợi IPC, chuyển bơm cảm ứng sang luồng URGENT_DISPLAY riêng không chặn Main Thread, đưa PaneTaskKeeper ra luồng nền thích nghi giảm >90% tải system_server, và bật cờ TRUSTED/SUPPORTS_TOUCH cho VirtualDisplay.",
+  "versionCode": 37,
+  "versionName": "0.21.0",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.21.0/carnext-launcher-0.21.0-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "8c0a4e7b7a42f2286190e121228ee5beec9a8d5303de166c7b660bdb1441747c",
+  "changelog": "CarNext Launcher 0.21.0 — Nâng cấp và tối ưu toàn diện hiệu năng cùng biểu tượng ứng dụng mới: - Biểu tượng ứng dụng và màn hình khởi động mới theo bộ nhận diện COPNext với chữ CAR nổi bật ở trung tâm. - Khởi động và tải danh sách ứng dụng nhanh hơn rõ rệt nhờ bộ nhớ đệm đĩa cho icon (giảm >99% dữ liệu qua cầu nối), pre-warm FlutterEngine sớm và tách luồng tác vụ nền. - 2 ô ứng dụng nhúng và cảm ứng mượt hơn: xử lý khôi phục task hoàn toàn ở nền, tái sử dụng bộ đệm chạm đa điểm (sửa lỗi thu phóng 2 ngón), cắt vẽ thừa sau SurfaceView và tạm dừng GPU ô nhúng khi mở Danh sách ứng dụng hoặc Cài đặt. - Giọng nói rảnh tay ổn định hơn: tách giải mã ASR khỏi luồng thu âm (chống mất chữ khi nói dài), vòng đệm không cấp phát bộ nhớ, loại bỏ giật UI Siri 16 Hz và giữ nguyên phiên trợ lý khi thời tiết cập nhật. - Tối ưu cuộn App Drawer, thanh trượt Control Center, tiến trình tải OTA, giảm bão sự kiện mạng/Hotspot và thu gọn kích thước APK/DEX.",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.3/carnext-launcher-0.20.3-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "7e7c3005e094c9561f322fcb9b98b5c6354f3f452d6a1f047ab4356e4a5cdb20",
-      "size": 18507323
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.21.0/carnext-launcher-0.21.0-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "182e6079a162c720c2d43b039c667b83545d75bc08fe6384d91f723149c7c50c",
+      "size": 18214933
     }
   },
   "package": "com.carnext.launcher",
