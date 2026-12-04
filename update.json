@@ -1,14 +1,14 @@
 {
-  "versionCode": 35,
-  "versionName": "0.20.2",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.2/carnext-launcher-0.20.2-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "fb8ec95f422e3666fe140e7e83635ac140804beb22bbab28af34a5282edd4671",
-  "changelog": "CarNext Launcher 0.20.2: Sửa triệt để lỗi không thao tác chạm được vào ứng dụng trong ô (giới hạn pointerId trong 0..15/0..31 theo chuẩn InputDispatcher của Android thay vì dùng bộ đếm pointer tăng mãi của Flutter); ẩn Presentation overlay và tự phục hồi chạm khi về Home; chỉ phát hành bản system head unit (arm64-v8a & armeabi-v7a).",
+  "versionCode": 36,
+  "versionName": "0.20.3",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.3/carnext-launcher-0.20.3-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "3473d24f294c088c6712cc43eb72102b2ce1ad71cbc44c3a66dcd5293d8156be",
+  "changelog": "CarNext Launcher 0.20.3: Tối ưu mạnh tốc độ cảm ứng trong ô ứng dụng — gộp sự kiện kéo tránh dồn hàng đợi IPC, chuyển bơm cảm ứng sang luồng URGENT_DISPLAY riêng không chặn Main Thread, đưa PaneTaskKeeper ra luồng nền thích nghi giảm >90% tải system_server, và bật cờ TRUSTED/SUPPORTS_TOUCH cho VirtualDisplay.",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.2/carnext-launcher-0.20.2-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "2b4532bfc38d0c445fad43002ebedca80d12bb8f69138bbd4a5c6d4d8bdeae19",
-      "size": 18503571
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.20.3/carnext-launcher-0.20.3-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "7e7c3005e094c9561f322fcb9b98b5c6354f3f452d6a1f047ab4356e4a5cdb20",
+      "size": 18507323
     }
   },
   "package": "com.carnext.launcher",
