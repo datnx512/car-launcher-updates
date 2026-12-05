@@ -1,14 +1,14 @@
 {
-  "versionCode": 38,
-  "versionName": "0.22.0",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.22.0/carnext-launcher-0.22.0-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "b6483e6167428a562baef3a4038d7621f00cdb385bfa66b7a72f3d2c1325e764",
-  "changelog": "CarNext Launcher 0.22.0 — Nâng cấp và tối ưu toàn diện Trợ Lý AI cho lái xe: - Định tuyến giọng đọc TTS thông minh (Tự động / Giọng máy / Cloud) triệt tiêu độ trễ lỗi ngầm khi dùng Gemini, Groq, DeepSeek, OpenRouter hoặc LLM nội bộ. - Trả lời dần theo thời gian thực (SSE Streaming), tự thử lại khi mạng 4G chập chờn và hủy kết nối tức thì khi chạm Siri Orb ngắt lời. - Nâng cấp trí tuệ xử lý tại chỗ (< 30 ms): hiểu số tiếng Việt bằng chữ từ ASR offline, chạy lệnh kép trong 1 câu, khớp tên app gần đúng/alias ô tô Việt Nam, hỏi âm lịch offline và dẫn đường về nhà/công ty theo ký ức đã lưu. - Thêm 5 công cụ điều khiển xe: đổi chỗ 2 ô, đóng ô, mở nhóm 2 app trên dock, bật/tắt độ sáng tự động và tắt/mở tiếng kèm nhớ mức âm lượng cũ. - Ổn định micro rảnh tay (chống tiếng chime tự chốt câu sớm), thêm gợi ý động theo thói quen thứ × giờ, chọn nhanh model theo provider và chỉnh độ nhạy từ đánh thức \"Hey CarNext\".",
+  "versionCode": 39,
+  "versionName": "0.22.1",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.22.1/carnext-launcher-0.22.1-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "0238d424b3d873805f8fc65598d68294d257d53826f2ad7093af79d2d74394ab",
+  "changelog": "CarNext Launcher 0.22.1 — Sửa lỗi không thao tác được ứng dụng trong ô và tinh chỉnh cử chỉ vuốt lên: - Khôi phục chạm, kéo và cuộn mượt trong ô: bỏ cờ TRUSTED/SUPPORTS_TOUCH khi tạo VirtualDisplay (nguyên nhân InputDispatcher gửi ACTION_CANCEL, huỷ mọi cú chạm dài hơn ~15 ms), dùng tổ hợp cờ chuẩn PUBLIC | OWN_CONTENT_ONLY | DESTROY_CONTENT_ON_REMOVAL kèm fallback an toàn trên Android 10–16. - Không còn reset con trỏ khi app chỉ chuyển sang inactive lúc bơm ACTION_DOWN; chỉ dọn trạng thái khi app thật sự rời nền (paused/hidden), bỏ qua move/up mồ côi và xác minh ACTION_DOWN sau khi gắn lại Surface. - Lấy InputManager tương thích Android 10–16 (Context.INPUT_SERVICE → InputManagerGlobal → InputManager) để chạm luôn được chuyển vào display ảo. - Thu vùng nhận vuốt lên từ 140 dp về 32 dp sát mép dưới ô: cuộn nội dung ở nửa dưới ô không còn bị biến thành mở bảng chọn app, trong khi vuốt từ vạch gợi ý vẫn mở bảng chọn. - Kiểm chứng: flutter analyze sạch, 613/613 test Flutter pass, unit test Kotlin (system) BUILD SUCCESSFUL.",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.22.0/carnext-launcher-0.22.0-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "9f1e4bd4353eb97e20a68700a6315634b6e2dafa85ba39483c2fd9a4c142276d",
-      "size": 18261393
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.22.1/carnext-launcher-0.22.1-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "08e0b99fadf935e2384c65f03e120ba10978118a73073855bd6eb5f846062049",
+      "size": 18261477
     }
   },
   "package": "com.carnext.launcher",
