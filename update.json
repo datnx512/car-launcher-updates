@@ -1,14 +1,14 @@
 {
-  "versionCode": 39,
-  "versionName": "0.22.1",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.22.1/carnext-launcher-0.22.1-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "0238d424b3d873805f8fc65598d68294d257d53826f2ad7093af79d2d74394ab",
-  "changelog": "CarNext Launcher 0.22.1 — Sửa lỗi không thao tác được ứng dụng trong ô và tinh chỉnh cử chỉ vuốt lên: - Khôi phục chạm, kéo và cuộn mượt trong ô: bỏ cờ TRUSTED/SUPPORTS_TOUCH khi tạo VirtualDisplay (nguyên nhân InputDispatcher gửi ACTION_CANCEL, huỷ mọi cú chạm dài hơn ~15 ms), dùng tổ hợp cờ chuẩn PUBLIC | OWN_CONTENT_ONLY | DESTROY_CONTENT_ON_REMOVAL kèm fallback an toàn trên Android 10–16. - Không còn reset con trỏ khi app chỉ chuyển sang inactive lúc bơm ACTION_DOWN; chỉ dọn trạng thái khi app thật sự rời nền (paused/hidden), bỏ qua move/up mồ côi và xác minh ACTION_DOWN sau khi gắn lại Surface. - Lấy InputManager tương thích Android 10–16 (Context.INPUT_SERVICE → InputManagerGlobal → InputManager) để chạm luôn được chuyển vào display ảo. - Thu vùng nhận vuốt lên từ 140 dp về 32 dp sát mép dưới ô: cuộn nội dung ở nửa dưới ô không còn bị biến thành mở bảng chọn app, trong khi vuốt từ vạch gợi ý vẫn mở bảng chọn. - Kiểm chứng: flutter analyze sạch, 613/613 test Flutter pass, unit test Kotlin (system) BUILD SUCCESSFUL.",
+  "versionCode": 40,
+  "versionName": "0.23.0",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.23.0/carnext-launcher-0.23.0-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "c61576c6d79137385d203874a9b0ed44ea90ff8cf4a2e4a40b1ef49356864b34",
+  "changelog": "CarNext Launcher 0.23.0 — Nâng cấp Trợ lý AI, Panel Điều khiển & Chụp ảnh màn hình Head Unit: - Nâng cấp toàn diện Panel Điều khiển (Control Center): mở tức thì không nháy spinner, bố cục 2 cột Liquid Glass thoáng hơn, dải trạng thái mạng/bộ nhớ trống/pin, tắt/bật tiếng nhanh trên thanh âm lượng, lưới 4 nút tiện ích (Chụp màn hình, Sáng tự động, Cài đặt máy, Khởi động lại xác nhận 2 chạm). - Thêm tính năng Chụp ảnh màn hình head unit 3 tầng (ScreenCapture/SurfaceControl trên bản system, PixelCopy ghép AppPaneView, fallback SYSRQ): tự đóng panel và hiện lại ô app trước khi chụp, lưu PNG vào Pictures/Screenshots kèm nút Xem mở ảnh ngay. - Đọc đoạn đầu ngay khi stream về (≥12 ký tự, cắt ở dấu câu, không cắt 28.5/TP.), các đoạn sau phát tuần tự nên không chồng tiếng; tiết kiệm thời gian chờ tới khi câu trả lời xong. - max_tokens 200 (giọng nói) / 400 (gõ chữ) và tự lùi khi provider trả 400 vì max_tokens (một lần, nhớ cho lượt sau); timeout 12s/20s, retry 250ms khi lỗi mạng tạm thời. - Cloud lỗi bất kỳ ⇒ thử lệnh cục bộ trước; không khớp mới báo lỗi tiếng Việt đúng loại (khoá API/giới hạn/máy chủ/mạng), kèm nút Thử lại; câu lỗi không bị đọc và không vào lịch sử. - Ngữ cảnh giàu hơn: app vừa dùng (\"gần đây: …\") và thói quen theo giờ vào prompt; prompt v3 trả lời trực tiếp từ ngữ cảnh, cho phép 2 tool khi cần, gợi ý get_weather. - Thời tiết mai / 3 ngày tới trả lời offline; thêm tool get_weather và system_info {what: time}. - Nhớ hội thoại giữa các lần mở (6 message, mặc định bật, tắt/xoá được trong Cài đặt). - Thẻ kết quả bấm được: nhạc Trước/Phát-Dừng/Sau, độ sáng & âm lượng ±5%, công tắc chế độ tối; chỉ tool an toàn và không đọc TTS; chip gợi ý thêm \"Mở <app vừa dùng>\". - Tốc độ đọc Chậm/Vừa/Nhanh cho cả giọng cloud lẫn giọng máy; cache MP3 tách theo tốc độ, tự dọn còn ≤64 tệp/16 MB. - Nhật ký hành động có dòng \"turn\" ghi route local/cloud, ttft và tổng thời gian mỗi lượt để đo độ trễ thật. - Kiểm chứng: flutter analyze sạch, 663/663 test Flutter pass, unit test Kotlin & build APK BUILD SUCCESSFUL, parity report OK.",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.22.1/carnext-launcher-0.22.1-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "08e0b99fadf935e2384c65f03e120ba10978118a73073855bd6eb5f846062049",
-      "size": 18261477
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.23.0/carnext-launcher-0.23.0-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "1b786e3e3a463df5ac197edfa2cc779752d270758f52fcd4197a2ddc978180ba",
+      "size": 18305645
     }
   },
   "package": "com.carnext.launcher",
