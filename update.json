@@ -1,14 +1,14 @@
 {
-  "versionCode": 43,
-  "versionName": "0.25.0",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.0/carnext-launcher-0.25.0-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "0aa302c96b5395243619bd64fbdfb357646e0cb03097b7d7915f7cc915f2d3c4",
-  "changelog": "CarNext Launcher 0.25.0 — Nâng cấp Trợ lý AI toàn diện (trò chuyện tự nhiên & bộ công cụ lái xe thực chiến): - Giao tiếp & trò chuyện: thêm phong cách Đồng hành / Gọn gàng, nút ghim Trò chuyện liên tục trên Siri Dock, nút 1 chạm Nghe lại / Nói tiếp, Follow-up thích ứng 6,5 giây khi Next hỏi lại, tự quên hội thoại cũ sau 4 giờ. - Điều phối hội thoại tức thì (<5 ms): hiểu \"Cảm ơn / Tạm biệt\" tự đóng êm, \"Nói lại đi\" đọc lại không tốn 4G, \"Nói chậm hơn / nhanh hơn\" chỉnh tốc độ đọc bằng giọng; chuẩn hoá giọng đọc tiếng Việt (lọc emoji/URL, đọc mượt °C, km/h, giờ, %). - Công cụ lái xe mới: dẫn đường turn-by-turn trực tiếp & tìm điểm gần đây (trạm xăng, bãi đỗ xe, cà phê, ATM...), chụp màn hình bằng giọng nói kèm nút Xem ảnh, hẹn giờ / nhắc nhở lái xe tự đọc thông báo khi hết giờ, và 4 kịch bản nhiều bước (Lái đêm, Đi làm, Về nhà, Nghỉ ngơi). - Hiểu tiếng Việt & đo hiệu năng: tự sửa lỗi nhận dạng giọng nói trong cabin (YouTube, Vietmap, Wi-Fi, Zalo, Spotify...), hiểu tăng/giảm âm lượng & độ sáng theo % cụ thể, tham chiếu \"mở nó ở ô phải\", và hiển thị thống kê hiệu năng trợ lý trong Cài đặt.",
+  "versionCode": 44,
+  "versionName": "0.25.1",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.1/carnext-launcher-0.25.1-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "323932766bde805567b75075840d6b5721ea294391a9b689a1872c7186e79df2",
+  "changelog": "CarNext Launcher 0.25.1 — Sửa triệt để các lỗi đường phản hồi khi trò chuyện với Trợ lý AI: - Sửa lỗi vỡ chữ tiếng Việt khi streaming SSE (dùng UTF-8 chunked decoder stateful), bỏ qua frame SSE hỏng/keepalive và giữ stream sống bằng idle timeout. - Sửa lỗi treo hàng đợi đọc TTS khi ttsDone về sớm, chống đọc lặp khi câu có giờ/nhiệt độ, chặn cắt đôi số thập phân 28.5 khi đang stream và xóa sạch chữ nháp sau khi đọc xong. - Cho phép nói đè hủy lượt đang suy nghĩ cũ; khung Gõ cho Next tự cuộn xuống tin nhắn mới nhất và hiện chỉ báo Đang suy nghĩ.",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.0/carnext-launcher-0.25.0-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "f8af06e654d1c9af03abd17ab0c34f6fbb039899134ee86f1e2d4009a97d8aa3",
-      "size": 18382389
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.1/carnext-launcher-0.25.1-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "b7d52e64adde565a2defb4d933b27bd73f8401bfa2d970280d10903e69e4ed27",
+      "size": 18387137
     }
   },
   "package": "com.carnext.launcher",
