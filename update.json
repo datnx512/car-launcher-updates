@@ -1,14 +1,14 @@
 {
-  "versionCode": 41,
-  "versionName": "0.24.0",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.24.0/carnext-launcher-0.24.0-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "425c65a359efb4a1fc0972e43a1222952dffaf134b7b897daef25cece0b6158a",
-  "changelog": "CarNext Launcher 0.24.0 — Cập nhật OTA ngay trên Dock & tối ưu cảm ứng trong ô: - Thêm nút cập nhật trực tiếp ngay trên Dock khi có bản phát hành mới (tự ẩn khi đã là bản mới nhất). - Chạm nút trên Dock để mở bảng cập nhật nhanh: xem phiên bản, dung lượng APK, ghi chú thay đổi và bấm Tải & cài đặt ngay. - Hỗ trợ bấm Thu nhỏ để tiếp tục dùng bản đồ/nhạc trong 2 ô trong khi vòng tiến trình % vẫn hiển thị trực tiếp trên Dock; tự giữ trạng thái lỗi để bấm Thử lại nếu mạng gián đoạn. - Tự động kiểm tra lại bản mới khi quay về màn hình chính quá 24 giờ cho head unit chạy liên tục nhiều ngày. - Tối ưu sâu luồng chạm cảm ứng trong ô app: bảo toàn dt sự kiện chạm và flush ACTION_MOVE cuối trước khi nhấc tay cho fling/cuộn mượt hơn, kẹp tọa độ chạm sát góc bo, truyền mảng phẳng Float32List giảm rác bộ nhớ IPC.",
+  "versionCode": 42,
+  "versionName": "0.24.1",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.24.1/carnext-launcher-0.24.1-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "4a27569c7306a18f78366f821ec7fec400e3a71c1d20c44b57a7694877cc3788",
+  "changelog": "CarNext Launcher 0.24.1 — Khắc phục toàn diện 8 chức năng Control Panel trên head unit thật (Android 10 / OTA), tạo cặp ứng dụng trên Dock & tối ưu audio focus Trợ lý AI: - Độ sáng & Sáng tự động: bỏ yêu cầu quyền priv-app CONTROL_DISPLAY_BRIGHTNESS để chỉnh trực tiếp qua Settings.System, tự tắt Auto khi kéo tay. - WiFi: tách trạng thái WiFi thật khỏi 4G, kiểm tra thật kết quả setWifiEnabled kèm fallback cmd wifi và bảng WiFi nổi. - Điểm phát (Hotspot): bổ sung hỗ trợ Android 10 qua ConnectivityManager.startTethering / WifiManager.startSoftAp và callback thật cho Android 11+. - Chế độ tối: thêm quyền MODIFY_DAY_NIGHT_MODE, gọi UiModeManager.setNightModeActivated và fallback cmd uimode. - Chụp ảnh màn hình 4 tầng: thêm đường screencap -p (chụp trọn cả ô app trên Android 10), đủ overload SurfaceControl API 29, PixelCopy ghép AppPaneView và fallback window draw. - Âm lượng: sửa lỗi chia nguyên khiến tụt 1 nấc khi kéo thanh trượt. - Nhạc, Cài đặt máy & Khởi động lại: tự gắn session nhạc mới qua OnActiveSessionsChangedListener, fallback phím media hệ thống, mở Settings có fallback và Khởi động lại tiến trình launcher sạch sẽ. - Dock & Trợ lý AI: thêm nút tạo cặp ứng dụng 2 bước trên Dock, quản lý AudioFocus cho giọng nói và nâng cấp trí nhớ ngữ cảnh.",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.24.0/carnext-launcher-0.24.0-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "d0578ef32dfeaba3dafb22c2fd16ea4c333c94d7fbfe929742a08471ce272e60",
-      "size": 18317601
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.24.1/carnext-launcher-0.24.1-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "fbf691a321e285865b29b7d941aa6dcb3a4942086e389a50d6df43d732e7cf96",
+      "size": 18356513
     }
   },
   "package": "com.carnext.launcher",
