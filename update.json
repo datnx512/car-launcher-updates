@@ -1,14 +1,14 @@
 {
-  "versionCode": 42,
-  "versionName": "0.24.1",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.24.1/carnext-launcher-0.24.1-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "4a27569c7306a18f78366f821ec7fec400e3a71c1d20c44b57a7694877cc3788",
-  "changelog": "CarNext Launcher 0.24.1 — Khắc phục toàn diện 8 chức năng Control Panel trên head unit thật (Android 10 / OTA), tạo cặp ứng dụng trên Dock & tối ưu audio focus Trợ lý AI: - Độ sáng & Sáng tự động: bỏ yêu cầu quyền priv-app CONTROL_DISPLAY_BRIGHTNESS để chỉnh trực tiếp qua Settings.System, tự tắt Auto khi kéo tay. - WiFi: tách trạng thái WiFi thật khỏi 4G, kiểm tra thật kết quả setWifiEnabled kèm fallback cmd wifi và bảng WiFi nổi. - Điểm phát (Hotspot): bổ sung hỗ trợ Android 10 qua ConnectivityManager.startTethering / WifiManager.startSoftAp và callback thật cho Android 11+. - Chế độ tối: thêm quyền MODIFY_DAY_NIGHT_MODE, gọi UiModeManager.setNightModeActivated và fallback cmd uimode. - Chụp ảnh màn hình 4 tầng: thêm đường screencap -p (chụp trọn cả ô app trên Android 10), đủ overload SurfaceControl API 29, PixelCopy ghép AppPaneView và fallback window draw. - Âm lượng: sửa lỗi chia nguyên khiến tụt 1 nấc khi kéo thanh trượt. - Nhạc, Cài đặt máy & Khởi động lại: tự gắn session nhạc mới qua OnActiveSessionsChangedListener, fallback phím media hệ thống, mở Settings có fallback và Khởi động lại tiến trình launcher sạch sẽ. - Dock & Trợ lý AI: thêm nút tạo cặp ứng dụng 2 bước trên Dock, quản lý AudioFocus cho giọng nói và nâng cấp trí nhớ ngữ cảnh.",
+  "versionCode": 43,
+  "versionName": "0.25.0",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.0/carnext-launcher-0.25.0-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "0aa302c96b5395243619bd64fbdfb357646e0cb03097b7d7915f7cc915f2d3c4",
+  "changelog": "CarNext Launcher 0.25.0 — Nâng cấp Trợ lý AI toàn diện (trò chuyện tự nhiên & bộ công cụ lái xe thực chiến): - Giao tiếp & trò chuyện: thêm phong cách Đồng hành / Gọn gàng, nút ghim Trò chuyện liên tục trên Siri Dock, nút 1 chạm Nghe lại / Nói tiếp, Follow-up thích ứng 6,5 giây khi Next hỏi lại, tự quên hội thoại cũ sau 4 giờ. - Điều phối hội thoại tức thì (<5 ms): hiểu \"Cảm ơn / Tạm biệt\" tự đóng êm, \"Nói lại đi\" đọc lại không tốn 4G, \"Nói chậm hơn / nhanh hơn\" chỉnh tốc độ đọc bằng giọng; chuẩn hoá giọng đọc tiếng Việt (lọc emoji/URL, đọc mượt °C, km/h, giờ, %). - Công cụ lái xe mới: dẫn đường turn-by-turn trực tiếp & tìm điểm gần đây (trạm xăng, bãi đỗ xe, cà phê, ATM...), chụp màn hình bằng giọng nói kèm nút Xem ảnh, hẹn giờ / nhắc nhở lái xe tự đọc thông báo khi hết giờ, và 4 kịch bản nhiều bước (Lái đêm, Đi làm, Về nhà, Nghỉ ngơi). - Hiểu tiếng Việt & đo hiệu năng: tự sửa lỗi nhận dạng giọng nói trong cabin (YouTube, Vietmap, Wi-Fi, Zalo, Spotify...), hiểu tăng/giảm âm lượng & độ sáng theo % cụ thể, tham chiếu \"mở nó ở ô phải\", và hiển thị thống kê hiệu năng trợ lý trong Cài đặt.",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.24.1/carnext-launcher-0.24.1-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "fbf691a321e285865b29b7d941aa6dcb3a4942086e389a50d6df43d732e7cf96",
-      "size": 18356513
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.0/carnext-launcher-0.25.0-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "f8af06e654d1c9af03abd17ab0c34f6fbb039899134ee86f1e2d4009a97d8aa3",
+      "size": 18382389
     }
   },
   "package": "com.carnext.launcher",
