@@ -1,14 +1,14 @@
 {
-  "versionCode": 44,
-  "versionName": "0.25.1",
-  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.1/carnext-launcher-0.25.1-system-arm64-v8a-PLATFORM-KEY.apk",
-  "sha256": "323932766bde805567b75075840d6b5721ea294391a9b689a1872c7186e79df2",
-  "changelog": "CarNext Launcher 0.25.1 — Sửa triệt để các lỗi đường phản hồi khi trò chuyện với Trợ lý AI: - Sửa lỗi vỡ chữ tiếng Việt khi streaming SSE (dùng UTF-8 chunked decoder stateful), bỏ qua frame SSE hỏng/keepalive và giữ stream sống bằng idle timeout. - Sửa lỗi treo hàng đợi đọc TTS khi ttsDone về sớm, chống đọc lặp khi câu có giờ/nhiệt độ, chặn cắt đôi số thập phân 28.5 khi đang stream và xóa sạch chữ nháp sau khi đọc xong. - Cho phép nói đè hủy lượt đang suy nghĩ cũ; khung Gõ cho Next tự cuộn xuống tin nhắn mới nhất và hiện chỉ báo Đang suy nghĩ.",
+  "versionCode": 45,
+  "versionName": "0.25.2",
+  "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.2/carnext-launcher-0.25.2-system-arm64-v8a-PLATFORM-KEY.apk",
+  "sha256": "d446bcea101e5a236f46793b5d40de3e31c7f6ab7ffddeadee947eebf0e4b5db",
+  "changelog": "",
   "abiApks": {
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.1/carnext-launcher-0.25.1-system-armeabi-v7a-PLATFORM-KEY.apk",
-      "sha256": "b7d52e64adde565a2defb4d933b27bd73f8401bfa2d970280d10903e69e4ed27",
-      "size": 18387137
+      "apkUrl": "https://github.com/datnx512/car-launcher-updates/releases/download/v0.25.2/carnext-launcher-0.25.2-system-armeabi-v7a-PLATFORM-KEY.apk",
+      "sha256": "9f6922022d31fb9817a66edff1ab4ff336f42c7d340c50754979d528e26c6c8c",
+      "size": 18397625
     }
   },
   "package": "com.carnext.launcher",
